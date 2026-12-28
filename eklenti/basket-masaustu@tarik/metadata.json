@@ -1,0 +1,7 @@
+{
+  "uuid": "basket-masaustu@tarik",
+  "name": "Basket Masaüstü",
+  "description": "Basket oyununu duvar kağıdının yerine masaüstü olarak çalıştırır.",
+  "shell-version": ["50"],
+  "version": 1
+}

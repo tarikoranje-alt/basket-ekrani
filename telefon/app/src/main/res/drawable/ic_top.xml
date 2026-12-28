@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- basketbol topu simgesi -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFEE7A22"
+        android:pathData="M30,54a24,24 0,1 0,48 0a24,24 0,1 0,-48 0z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF3A1A08"
+        android:strokeWidth="2.4"
+        android:pathData="M30,54a24,24 0,1 0,48 0a24,24 0,1 0,-48 0z M30,54L78,54 M54,30L54,78 M38,37Q48,54 38,71 M70,37Q60,54 70,71" />
+</vector>
